@@ -1,0 +1,6 @@
+aws_region          = "eu-west-1"
+project_id          = "cmtr-a7qm9ixv"
+vpc_name            = "cmtr-a7qm9ixv-vpc"
+public_subnet_name  = "cmtr-a7qm9ixv-public-subnet-1"
+security_group_name = "cmtr-a7qm9ixv-sg"
+instance_type       = "t3.micro"
